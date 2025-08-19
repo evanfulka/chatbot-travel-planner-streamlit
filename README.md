@@ -14,7 +14,7 @@ Ini adalah proyek akhir untuk kursus AI for Data Scientist. Travi adalah chatbot
 - **Bahasa**: Python
 
 ## Cara Menjalankan Proyek
-1.  Clone repositori ini: `git clone [URL_REPO_ANDA]`
+1.  Clone repositori ini: `git clone https://github.com/evanfulka/chatbot-travel-planner-streamlit`
 2.  Buat virtual environment: `python -m venv venv`
 3.  Aktifkan environment: `source venv/bin/activate` (atau `.\venv\Scripts\activate` di Windows)
 4.  Install dependensi: `pip install -r requirements.txt`
